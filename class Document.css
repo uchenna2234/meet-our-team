@@ -1,0 +1,36 @@
+.product-card{
+    border: 3px solid yellow;
+    border-top-right-radius:40px;
+    padding:30px;
+    margin:10px auto;
+    width:300px;
+    background-color: rgb(9, 9, 56);
+    text-align: center;
+    color: whitesmoke;
+
+}
+ .title{
+    color: #ffff00;
+    
+ }
+  .label{
+    border-bottom: 2px solid yellow;
+    padding: 10px;
+  }
+  .btn{
+    border: 2px solid yellow;
+    padding: 10px;
+    width: 90%;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 10px;
+    color: whitesmoke;
+    transition: all 0.3s;
+  }
+  .btn:hover{
+    background-color: yellow;
+    color: darkslateblue;
+  }
+  .product-detial{
+    margin-bottom: 20px;
+  }

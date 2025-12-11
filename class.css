@@ -1,0 +1,130 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+.containter1{
+    width: 30%;
+}
+.item1{
+background-color: lightgray;
+margin-bottom: 20px;
+text-align: center;
+padding: 30px;
+display: flex;
+gap: 15px;
+
+
+}
+.photo{
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    background-color: blue;
+    flex-shrink: 0;
+}
+.HEAD{
+   display: flex;
+   margin:  0 auto;
+   justify-content: center;
+   max-width: 1140px;
+   gap: 40px;
+   padding-top: 50px;
+}
+button{
+    padding: 10PX;
+    background-color: blue;
+    color: white;
+    width: 90px;
+    margin-top: 15px;
+}
+.inp{
+    width: 600px;
+    height: 30px;
+}
+select{
+    width: 605px;
+    margin-bottom: 20px;
+    height: 30px;
+ 
+}
+input{
+    margin-bottom: 20px;
+}
+textarea{
+    width: 600px;
+    height: 100px;
+}
+label{
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+.section{
+padding: 100px 0;
+}
+/*second----project*/
+img{
+    border-radius: 60%;
+    height: 70px;
+}
+.contener{
+ text-align: center;
+}
+h1{
+    text-align: center;
+    color: #1c2c5f;
+}
+p{
+    text-align: center;
+}
+/*third----project*/
+.user-photo{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+h1{
+    text-align: center;
+    margin-top: 40px;
+}
+.user-profile{
+    border:2px solid #ff0000 ;
+    height: 150px;
+    width: 150px;
+    margin-bottom: 10px;
+    text-align: center;
+    height: 150px;
+    width: 200px;
+    margin: 5px auto;
+    padding-bottom: 20px;
+    border-radius: 5px;
+    background-color: white;
+}
+.user-profile:hover{
+    transform: scale(1.05);
+    
+}
+.user-name{
+    margin-bottom: 15px;
+}
+.user-role{
+    color: darkgrey;
+}
+#user-profile-0{
+    border:2px solid red ;
+}
+#user-profile-1{
+    border:2px solid darkcyan ;
+}
+#user-profile-2{
+    border: 2px solid darkolivegreen;
+}
+#user-profile-3{
+    border: 2px solid orange;
+}
+body{
+    background-color: aliceblue;
+}

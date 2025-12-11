@@ -1,0 +1,49 @@
+.user-photo{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+h1{
+    text-align: center;
+    margin-top: 40px;
+}
+.user-profile{
+    border:2px solid #ff0000 ;
+    height: 150px;
+    width: 150px;
+    margin-bottom: 10px;
+    text-align: center;
+    height: 150px;
+    width: 200px;
+    margin: 5px auto;
+    padding-bottom: 20px;
+    border-radius: 5px;
+    background-color: white;
+}
+.user-profile:hover{
+    transform: scale(1.05);
+    
+}
+.user-name{
+    margin-bottom: 15px;
+}
+.user-role{
+    color: darkgrey;
+}
+#user-profile-0{
+    border:2px solid red ;
+}
+#user-profile-1{
+    border:2px solid darkcyan ;
+}
+#user-profile-2{
+    border: 2px solid darkolivegreen;
+}
+#user-profile-3{
+    border: 2px solid orange;
+}
+body{
+    background-color: aliceblue;
+}
